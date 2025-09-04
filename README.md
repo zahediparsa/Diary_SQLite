@@ -1,0 +1,1 @@
+This is a simple diary that uses sqlite 3 to store and fetch data in python
